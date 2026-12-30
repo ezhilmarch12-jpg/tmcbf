@@ -1,0 +1,11 @@
+# Source datasets are not redistributed (see README)
+data/
+*.apk
+*.exe
+*.dll
+*.pkl
+*.joblib
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.env

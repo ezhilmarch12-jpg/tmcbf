@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you use TMCBF, please cite it as below."
+title: "TMCBF: Temporal Malware Classification Benchmarking Framework"
+version: "1.0"
+date-released: 2026-12-30
+license: MIT
+repository-code: "https://github.com/ezhilmarch12-jpg/tmcbf"
+authors:
+  - family-names: Ezhilarasan
+    given-names: E.
+    orcid: "https://orcid.org/0000-0001-5000-4577"
+    affiliation: "The Apollo University"
+  - family-names: Joshna
+    given-names: Aravinda
+    affiliation: "The Apollo University"
+  - family-names: Joshna
+    given-names: I.
+    affiliation: "The Apollo University"
+  - family-names: Devi
+    given-names: J.
+    affiliation: "The Apollo University"

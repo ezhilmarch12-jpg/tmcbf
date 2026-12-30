@@ -1,0 +1,12 @@
+{
+  "title": "TMCBF evaluation artefacts: chronological split manifests, per-period results and audit logs for KronoDroid and Brazilian PE",
+  "upload_type": "software",
+  "license": "MIT",
+  "keywords": ["malware detection", "concept drift", "temporal evaluation", "dataset shift", "SHAP", "benchmarking"],
+  "creators": [
+    {"name": "Ezhilarasan, E.", "affiliation": "The Apollo University", "orcid": "0000-0001-5000-4577"},
+    {"name": "Joshna, Aravinda", "affiliation": "The Apollo University"},
+    {"name": "Joshna, I.", "affiliation": "The Apollo University"},
+    {"name": "Devi, J.", "affiliation": "The Apollo University"}
+  ]
+}
